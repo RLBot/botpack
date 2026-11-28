@@ -82,3 +82,6 @@
 [submodule "Botpack/CaYaHeatSeekerBot"]
 	path = Botpack/CaYaHeatSeekerBot
 	url = https://github.com/CaYatur/CaYaHeatSeekerBot.git
+[submodule "Botpack/Justin-The-Ball-Destroyer-GCO"]
+	path = Botpack/Justin-The-Ball-Destroyer-GCO
+	url = https://github.com/Vermatten/Justin-The-Ball-Destroyer-GCO.git

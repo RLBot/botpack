@@ -28,6 +28,9 @@
 [submodule "Botpack/NoobBlack"]
 	path = Botpack/NoobBlack
 	url = https://github.com/NicEastvillage/Noob-Black-425.git
+[submodule "Botpack/Noob-Blue"]
+	path = Botpack/Noob-Blue
+	url = https://github.com/rocketeeroof/Noob-Blue.git
 [submodule "Botpack/PartyCannon"]
 	path = Botpack/PartyCannon
 	url = https://github.com/NicEastvillage/PartyCannon.git
@@ -91,3 +94,9 @@
 [submodule "Botpack/Goofball-GCO-1v1"]
 	path = Botpack/Goofball-GCO-1v1
 	url = https://github.com/Animentors/Goofball-GCO-1v1.git
+[submodule "Noob-Blue"]
+	path = Noob-Blue
+	url = https://github.com/rocketeeroof/Noob-Blue.git
+[submodule "Botpack/Noob-Blue"]
+	path = Botpack/Noob-Blue
+	url = https://github.com/rocketeeroof/Noob-Blue.git

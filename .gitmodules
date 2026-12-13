@@ -88,3 +88,6 @@
 [submodule "Botpack/Droppy"]
 	path = Botpack/Droppy
 	url = https://github.com/JEK0x81D/Droppy.git
+[submodule "Botpack/Goofball-GCO-1v1"]
+	path = Botpack/Goofball-GCO-1v1
+	url = https://github.com/Animentors/Goofball-GCO-1v1.git

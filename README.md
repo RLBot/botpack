@@ -19,6 +19,7 @@ Requirements:
 - **bob.toml**: A properly configured `bob.toml` file which allows our tool [bob](https://github.com/RLBot/bob) to build and package the submission. See the bob repository for further instructions and examples.
 - **Skill Limit**: Your bot must be not be in the top 100 due to the risk of cheaters taking advantage of your bot. Guideline: if your bot is equal to Galactus or better, it's too good.
 - **License (optional)**: Add a [LICENSE](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository) file for your bot. The license must allow this bot pack to use the code and distribute the submission. If you do not include a LICENSE, the bot pack defaults to the [MIT license](https://license.md/licenses/mit-license/).
+- **Hivemind (recommended for ML bots)**: Set `hivemind = true` in `[settings]` and implement the hivemind interface (`Hivemind` in Python or `HivemindAgent` in Rust). RLBot then starts one process for all cars with your agent id on the same team. That process loads the model once instead of once per car. It can batch inference across those cars. RLBot starts a separate process for each team. See [Hiveminds](https://wiki.rlbot.org/v5/botmaking/hiveminds/).
 
 After checking the requirements above, make a pull request to this repository that adds your bot as a submodule using `git submodule add <yourgitrepo.git>`.
 

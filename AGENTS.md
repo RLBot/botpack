@@ -61,7 +61,7 @@ Check the `[settings]` table:
 - [ ] `run_command` and `run_command_linux` are optional in the source config. Bob overwrites both with the built binary paths; the values only matter when running the bot straight from the repository.
 - [ ] `logo_file` is either a real path or omitted. An empty `logo_file = ""` breaks bob: it resolves to the config's parent directory and `fs::copy` fails (PR #6). Bob falls back to `logo.png` when the key is absent.
 - [ ] `loadout_file`, when present, points to a file that exists.
-- [ ] `hivemind` is set deliberately. `true` means one process controls all cars with that agent id.
+- [ ] `hivemind` is set deliberately. `true` means one process controls all cars with that agent id on the same team. Prefer `true` for ML bots: one process loads the model once instead of once per car, and it can batch inference across the team's cars. The bot must implement the hivemind interface; the flag alone does not change a per-car bot into a hivemind.
 
 Check the `[details]` table. The README requires every field:
 

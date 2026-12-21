@@ -94,3 +94,6 @@
 [submodule "Botpack/Carnage-New"]
 	path = Botpack/Carnage-New
 	url = https://github.com/vfxjam3r/Carnage-New.git
+[submodule "Botpack/Jumper"]
+	path = Botpack/Jumper
+	url = https://github.com/cloudyfav/JumperV5.1.git

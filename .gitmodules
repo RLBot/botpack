@@ -91,6 +91,9 @@
 [submodule "Botpack/Goofball-GCO-1v1"]
 	path = Botpack/Goofball-GCO-1v1
 	url = https://github.com/Animentors/Goofball-GCO-1v1.git
+[submodule "Botpack/Zolfy-Botpack"]
+	path = Botpack/Zolfy-Botpack
+	url = https://github.com/Vermatten/Zolfy-Botpack.git
 [submodule "Botpack/Carnage-New"]
 	path = Botpack/Carnage-New
 	url = https://github.com/vfxjam3r/Carnage-New.git

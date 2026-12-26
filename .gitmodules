@@ -97,3 +97,6 @@
 [submodule "Botpack/Carnage-New"]
 	path = Botpack/Carnage-New
 	url = https://github.com/vfxjam3r/Carnage-New.git
+[submodule "Botpack/Prism31"]
+	path = Botpack/Prism31
+	url = https://github.com/larakaillebg-lab/Prism31.git

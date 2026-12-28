@@ -100,3 +100,6 @@
 [submodule "Botpack/Jumper"]
 	path = Botpack/Jumper
 	url = https://github.com/cloudyfav/JumperV5.1.git
+[submodule "Botpack/Atom"]
+	path = Botpack/Atom
+	url = https://github.com/markschatza/atom-rlbot.git
